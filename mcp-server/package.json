@@ -4,8 +4,8 @@
   "description": "MCP Server for AI Book Tracker supporting Stdio and SSE",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js",
-    "start-sse": "node index-sse.js"
+    "start": "node index-sse.js",
+    "start-stdio": "node index.js"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^0.6.0",
