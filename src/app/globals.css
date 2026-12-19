@@ -1220,6 +1220,44 @@ html, body {
     padding-inline: 0.75rem;
   }
 
+  .header-add-book {
+    flex-basis: 100%;
+    min-height: 44px;
+  }
+
+  .add-book-backdrop {
+    height: 100dvh;
+    padding: 0.75rem;
+  }
+
+  .add-book-backdrop .modal-content {
+    max-height: 100%;
+    overscroll-behavior: contain;
+  }
+
+  .add-book-backdrop .modal-header,
+  .add-book-backdrop .modal-body {
+    padding: 1rem;
+  }
+
+  .add-book-backdrop .form-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .add-book-backdrop .form-input,
+  .add-book-backdrop .form-textarea,
+  .add-book-backdrop .filter-select {
+    font-size: 1rem;
+  }
+
+  .add-book-search-form > div {
+    min-width: 0;
+  }
+
+  .add-book-form-actions {
+    flex-wrap: wrap;
+  }
+
   .metrics-grid,
   .view-tabs-container {
     grid-template-columns: repeat(2, minmax(0, 1fr));
