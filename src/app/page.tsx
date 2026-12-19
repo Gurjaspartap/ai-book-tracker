@@ -479,7 +479,7 @@ export default function Home() {
             ⏱️ Timer
           </button>
           
-          <button className="btn btn-primary" onClick={() => setAddOpen(true)}>
+          <button className="btn btn-primary header-add-book" onClick={() => setAddOpen(true)}>
             ➕ Add Book
           </button>
         </div>

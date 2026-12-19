@@ -229,7 +229,7 @@ export default function AddBookModal({ isOpen, onClose, onBookAdded, existingBoo
   };
 
   return (
-    <div className="modal-backdrop" onClick={onClose}>
+    <div className="modal-backdrop add-book-backdrop" onClick={onClose}>
       <div className="modal-content" onClick={(e) => e.stopPropagation()} style={{ maxWidth: "580px" }}>
         <div className="modal-header">
           <h2 className="modal-title">Add New Book</h2>
@@ -270,7 +270,7 @@ export default function AddBookModal({ isOpen, onClose, onBookAdded, existingBoo
                 </label>
               </div>
 
-              <form onSubmit={handleSearch} style={{ display: "flex", gap: "0.5rem" }}>
+              <form onSubmit={handleSearch} className="add-book-search-form" style={{ display: "flex", gap: "0.5rem" }}>
                 <div style={{ position: "relative", flexGrow: 1 }}>
                   <input
                     type="text"
@@ -481,7 +481,7 @@ export default function AddBookModal({ isOpen, onClose, onBookAdded, existingBoo
                 />
               </div>
 
-              <div style={{ display: "flex", gap: "0.5rem", marginTop: "0.5rem" }}>
+              <div className="add-book-form-actions" style={{ display: "flex", gap: "0.5rem", marginTop: "0.5rem" }}>
                 <button
                   type="button"
                   className="btn btn-secondary"
