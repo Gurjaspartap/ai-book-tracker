@@ -1090,6 +1090,7 @@ html, body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 0.75rem;
   border-bottom: 1px solid var(--border-color);
   padding-bottom: 0.75rem;
 }
@@ -1101,6 +1102,8 @@ html, body {
   display: flex;
   align-items: center;
   gap: 0.5rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .author-books-scroll {
@@ -1177,4 +1180,78 @@ html, body {
   width: 100%;
   height: 26px;
   margin-top: auto;
+}
+
+@media (max-width: 800px) {
+  .app-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .header-actions,
+  .view-tabs-container,
+  .shelf-tabs {
+    flex-wrap: wrap;
+  }
+
+  .search-wrapper {
+    flex-basis: 100%;
+    min-width: 0;
+  }
+
+  .filters-wrapper,
+  .filter-select,
+  .user-badge {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 580px) {
+  .app-container {
+    padding: 1.25rem 1rem;
+    gap: 1.25rem;
+  }
+
+  .header-actions {
+    gap: 0.5rem;
+  }
+
+  .header-actions .btn {
+    padding-inline: 0.75rem;
+  }
+
+  .metrics-grid,
+  .view-tabs-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .metrics-grid {
+    gap: 0.5rem;
+  }
+
+  .metric-card,
+  .author-row-card {
+    padding: 0.875rem;
+  }
+
+  .view-tabs-container {
+    display: grid;
+    margin-bottom: 0;
+  }
+
+  .view-tab-btn {
+    padding-inline: 0.5rem;
+  }
+
+  .books-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));
+  }
+
+  .author-add-box {
+    flex-direction: column;
+  }
+
+  .author-add-box .form-input {
+    font-size: 1rem;
+  }
 }
